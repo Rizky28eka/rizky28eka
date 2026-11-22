@@ -15,7 +15,7 @@ I build web and mobile products end to end, from the interface to the API and da
 | [**SIKAWAN**](https://github.com/Rizky28eka/sikawan-face-recognition) · [case study](https://heyeka.vercel.app/projects/sikawan) | Employee attendance with face recognition and GPS geofencing. My undergraduate thesis. | Laravel, React, FastAPI, OpenCV, PostgreSQL |
 | [**Harmoni Sehat**](https://github.com/Rizky28eka/harmoni-sehat) · [case study](https://heyeka.vercel.app/projects/harmoni-sehat) | Telehealth platform for patients, doctors, clinics and pharmacies: booking, chat, e-prescriptions. | Flutter, Node.js, TypeScript, MongoDB |
 
-More work (client and company projects) is on the [portfolio](https://heyeka.vercel.app/#works).
+More work (client and company projects) is on the [portfolio](https://heyeka.vercel.app/#work).
 
 ---
 
