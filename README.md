@@ -18,6 +18,16 @@ Open to freelance work and collaboration.
 
 Client and company work is described on the [portfolio](https://heyeka.io/#work). Its source code is not all public.
 
+## Bolo Technology and Bolo Joki
+
+Product designs and starter implementations. Each repo states its own status in the README.
+
+**Working MVPs with CI (API, web, mobile scaffold):** [KlinikQ](https://github.com/Rizky28eka/klinikq) (clinic queue, NestJS) · [KostTertib](https://github.com/Rizky28eka/kosttertib) (boarding-house management, Next.js, tRPC) · [RasaPOS](https://github.com/Rizky28eka/rasapos) (restaurant POS, Elixir Phoenix, Flutter). Mobile screens are not yet verified on a device.
+
+**Design stage (stack, roles, integrations, phased plan; no application code yet):**
+Bolo Technology: [BengkelPro](https://github.com/Rizky28eka/bengkelpro) · [TPQku](https://github.com/Rizky28eka/tpqku) · [KoperasiKu](https://github.com/Rizky28eka/koperasiku) · [WargaHub](https://github.com/Rizky28eka/wargahub) · [TiketKita](https://github.com/Rizky28eka/tiketkita) · [RuangCari](https://github.com/Rizky28eka/ruangcari) · [GrosirGo](https://github.com/Rizky28eka/grosirgo) · [BoloAssist](https://github.com/Rizky28eka/boloassist) · [EnergiCerdas](https://github.com/Rizky28eka/energicerdas) · [MentorKelas](https://github.com/Rizky28eka/mentorkelas) · [PantauCloud](https://github.com/Rizky28eka/pantaucloud)
+Bolo Joki: [GrowSense](https://github.com/Rizky28eka/growsense) · [AquaWatch](https://github.com/Rizky28eka/aquawatch) · [HadirTap](https://github.com/Rizky28eka/hadirtap) · [KunciAman](https://github.com/Rizky28eka/kunciaman) · [NotaScan](https://github.com/Rizky28eka/notascan) · [DaunCerdas](https://github.com/Rizky28eka/dauncerdas) · [SentimenScope](https://github.com/Rizky28eka/sentimenscope) · [DokumenTanya](https://github.com/Rizky28eka/dokumentanya) · [SalesForecast](https://github.com/Rizky28eka/salesforecast) · [PilihCerdas](https://github.com/Rizky28eka/pilihcerdas) · [DataKita](https://github.com/Rizky28eka/datakita) · [SitasiCerdas](https://github.com/Rizky28eka/sitasicerdas)
+
 ## Tools, with where they are used
 
 | Tool | Public example |
