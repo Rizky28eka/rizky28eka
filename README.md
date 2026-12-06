@@ -8,8 +8,6 @@ Bekasi, Indonesia · Informatics, Universitas AMIKOM Yogyakarta
 
 [Portfolio](https://heyeka.io) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Email](mailto:rizkyeka.dev@gmail.com) · [Instagram](https://www.instagram.com/rzkyhryd._/)
 
-**English** · [Bahasa Indonesia](#bahasa-indonesia)
-
 </div>
 
 ---
@@ -40,13 +38,30 @@ I build apps people actually open on their phones: the mobile app, the API behin
 
 ## Featured projects
 
-| Project | What it does | Check it yourself |
-|---|---|---|
-| [**Tamajiwa**](https://github.com/Rizky28eka/tamajiwa-nursing-care) | Nursing care documentation for students and lecturers. Flutter, Laravel. | [![CI](https://github.com/Rizky28eka/tamajiwa-nursing-care/actions/workflows/ci.yml/badge.svg)](https://github.com/Rizky28eka/tamajiwa-nursing-care/actions) · [case study](https://heyeka.io/projects/tamajiwa) |
-| [**SIKAWAN**](https://github.com/Rizky28eka/sikawan-face-recognition) | Attendance with face recognition and GPS geofencing, my undergraduate thesis. Laravel, React, FastAPI, OpenCV. | Thesis field test: 93.75% across 16 identities · [evaluation script](https://github.com/Rizky28eka/sikawan-face-recognition/blob/HEAD/ai-service/tools/evaluate_model.py) · [case study](https://heyeka.io/projects/sikawan) |
-| [**Harmoni Sehat**](https://github.com/Rizky28eka/harmoni-sehat) | Telehealth for patients, doctors, clinics and pharmacies. Flutter, Node.js, TypeScript, MongoDB. | [source and tests](https://github.com/Rizky28eka/harmoni-sehat) · [case study](https://heyeka.io/projects/harmoni-sehat) |
-| [**Everything Task**](https://github.com/Rizky28eka/everything-task-app) | Offline-first task manager. Flutter, BLoC. | [source and tests](https://github.com/Rizky28eka/everything-task-app) · [case study](https://heyeka.io/projects/everything-task) |
-| [**Academic Supervision Instrument**](https://github.com/Rizky28eka/instrument-pengajaran) | Teacher supervision scoring, print and CSV export. React, TypeScript, Firebase. | [source and tests](https://github.com/Rizky28eka/instrument-pengajaran) · [case study](https://heyeka.io/projects/instrumen-supervisi) |
+### [Tamajiwa](https://github.com/Rizky28eka/tamajiwa-nursing-care)
+Nursing care documentation for students and lecturers.
+**Stack:** Flutter · Laravel
+[Repository](https://github.com/Rizky28eka/tamajiwa-nursing-care) · [Case study](https://heyeka.io/projects/tamajiwa) · [![CI](https://github.com/Rizky28eka/tamajiwa-nursing-care/actions/workflows/ci.yml/badge.svg)](https://github.com/Rizky28eka/tamajiwa-nursing-care/actions)
+
+### [SIKAWAN](https://github.com/Rizky28eka/sikawan-face-recognition)
+Attendance with face recognition and GPS geofencing, my undergraduate thesis. Field test: 93.75% across 16 identities.
+**Stack:** Laravel · React · FastAPI · OpenCV
+[Repository](https://github.com/Rizky28eka/sikawan-face-recognition) · [Case study](https://heyeka.io/projects/sikawan) · [Evaluation script](https://github.com/Rizky28eka/sikawan-face-recognition/blob/HEAD/ai-service/tools/evaluate_model.py)
+
+### [Harmoni Sehat](https://github.com/Rizky28eka/harmoni-sehat)
+Telehealth for patients, doctors, clinics and pharmacies.
+**Stack:** Flutter · Node.js · TypeScript · MongoDB
+[Repository](https://github.com/Rizky28eka/harmoni-sehat) · [Case study](https://heyeka.io/projects/harmoni-sehat)
+
+### [Everything Task](https://github.com/Rizky28eka/everything-task-app)
+Offline-first task manager.
+**Stack:** Flutter · BLoC
+[Repository](https://github.com/Rizky28eka/everything-task-app) · [Case study](https://heyeka.io/projects/everything-task)
+
+### [Academic Supervision Instrument](https://github.com/Rizky28eka/instrument-pengajaran)
+Teacher supervision scoring with print and CSV export.
+**Stack:** React · TypeScript · Firebase
+[Repository](https://github.com/Rizky28eka/instrument-pengajaran) · [Case study](https://heyeka.io/projects/instrumen-supervisi)
 
 Client and company work is described on the [portfolio](https://heyeka.io/#work). Not all of its source code is public.
 
@@ -77,45 +92,3 @@ Client and company work is described on the [portfolio](https://heyeka.io/#work)
 ## Let's talk
 
 Got an app idea, a prototype that needs to become real, or just want to compare notes on Flutter and Laravel? Reach me on the [portfolio](https://heyeka.io), [LinkedIn](https://www.linkedin.com/in/rizky28eka/) or [email](mailto:rizkyeka.dev@gmail.com).
-
----
-
-<a id="bahasa-indonesia"></a>
-
-## 🇮🇩 Bahasa Indonesia
-
-### Halo, saya Rizky Eka Haryadi 👋
-
-**Full-stack & mobile developer · Penggiat AI terapan · Founder Bolo Technology**
-
-Bekasi, Indonesia · Informatika, Universitas AMIKOM Yogyakarta
-
-### Tentang saya
-
-Saya membuat aplikasi yang benar-benar dibuka orang di ponselnya: aplikasi mobile, API di baliknya, dan dasbor untuk mengelolanya. Saya suka mengubah proses sehari-hari yang berantakan (presensi, dokumentasi asuhan keperawatan, kunjungan klinik) menjadi sesuatu yang kecil, cepat, dan jelas.
-
-- 🎓 Mahasiswa Informatika Universitas AMIKOM Yogyakarta. Skripsi saya, SIKAWAN, adalah sistem presensi dengan pengenalan wajah.
-- 🧱 Sehari-hari memakai Flutter, Laravel, React, dan Node.js; Python saya pakai saat proyek butuh computer vision atau ML.
-- 🏢 Founder & CEO Bolo Technology, membuat perangkat lunak untuk usaha kecil dan komunitas.
-- 🌱 Sekarang sedang memperdalam AI terapan dan computer vision, serta merilis aplikasi mobile dengan tes dan CI yang kuat.
-- 🤝 Terbuka untuk kerja freelance dan kolaborasi. Silakan menyapa.
-
-### Teknologi
-
-| Bidang | Yang saya pakai |
-|---|---|
-| Bahasa | Dart, TypeScript, JavaScript, PHP, Python |
-| Mobile | Flutter (Riverpod, BLoC) |
-| Frontend | React, Inertia, Tailwind CSS |
-| Backend | Laravel, Node.js, FastAPI |
-| Basis data | PostgreSQL, MongoDB, Redis, Firebase |
-| AI / CV | OpenCV, scikit-learn, TensorFlow |
-| DevOps | Docker, GitHub Actions |
-
-### Proyek unggulan
-
-Daftar proyek, tautan kode, dan studi kasusnya ada di tabel [Featured projects](#featured-projects) di atas. Pekerjaan klien dan perusahaan dijelaskan di [portofolio](https://heyeka.io/#work); tidak semua kodenya publik.
-
-### Ngobrol yuk
-
-Punya ide aplikasi, prototipe yang ingin dijadikan nyata, atau sekadar tukar pikiran soal Flutter dan Laravel? Hubungi saya lewat [portofolio](https://heyeka.io), [LinkedIn](https://www.linkedin.com/in/rizky28eka/), atau [email](mailto:rizkyeka.dev@gmail.com).
