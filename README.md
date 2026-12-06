@@ -2,7 +2,7 @@
 
 # Hi, I'm Rizky Eka Haryadi 👋
 
-**Full-stack & mobile developer · Applied AI tinkerer · Founder at Bolo Technology**
+**Full-stack & mobile developer · Applied AI tinkerer**
 
 Bekasi, Indonesia · Informatics, Universitas AMIKOM Yogyakarta
 
@@ -18,7 +18,6 @@ I build apps people actually open on their phones: the mobile app, the API behin
 
 - 🎓 Informatics student at Universitas AMIKOM Yogyakarta. My thesis, SIKAWAN, is a face-recognition attendance system.
 - 🧱 I mostly work across Flutter, Laravel, React and Node.js, and reach for Python when a project needs computer vision or ML.
-- 🏢 Founder & CEO of Bolo Technology, building software for small businesses and communities.
 - 🌱 Currently going deeper on applied AI and computer vision, and on shipping mobile apps with solid tests and CI.
 - 🤝 Open to freelance work and collaboration. Just say hi.
 
