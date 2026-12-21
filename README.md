@@ -1,12 +1,14 @@
 <div align="center">
 
-# Hi, I'm Rizky Eka Haryadi 👋
+<img src="./wrapped/out/hero.svg" width="100%" alt="Eka's GitHub Wrapped: Rizky Eka Haryadi, full-stack & mobile developer" />
 
-**Full-stack & mobile developer · Applied AI tinkerer**
-
-Bekasi, Indonesia · Informatics, Universitas AMIKOM Yogyakarta
+**Rizky Eka Haryadi** · Bekasi, Indonesia · Informatics, Universitas AMIKOM Yogyakarta
 
 [Portfolio](https://heyeka.io) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Email](mailto:rizkyeka.dev@gmail.com) · [Instagram](https://www.instagram.com/rzkyhryd._/)
+
+<img src="./wrapped/out/stats.svg" width="100%" alt="This year on GitHub: contributions per month, longest streak, best month, best day and stars" />
+
+<img src="./wrapped/out/languages.svg" width="100%" alt="Top languages across public repositories" />
 
 </div>
 
@@ -63,17 +65,6 @@ Teacher supervision scoring with print and CSV export.
 [Repository](https://github.com/Rizky28eka/instrument-pengajaran) · [Case study](https://heyeka.io/projects/instrumen-supervisi)
 
 Client and company work is described on the [portfolio](https://heyeka.io/#work). Not all of its source code is public.
-
-## GitHub stats
-
-<div align="center">
-
-![Rizky's GitHub stats](https://github-readme-stats.vercel.app/api?username=Rizky28eka&show_icons=true&hide_border=true&count_private=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rizky28eka&layout=compact&hide_border=true)
-
-![Contribution streak](https://streak-stats.demolab.com?user=Rizky28eka&hide_border=true)
-
-</div>
 
 ## Tools, with where they are used
 
