@@ -8,7 +8,7 @@ Bekasi, Indonesia · Informatics, Universitas AMIKOM Yogyakarta
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-heyeka.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://heyeka.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rizky28eka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizky28eka/)
-[![Email](https://img.shields.io/badge/Email-rizkyeka.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rizkyeka.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-r28eka%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r28eka@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-rzkyhryd._-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rzkyhryd._/)
 
 </div>
@@ -63,4 +63,4 @@ Client and company work is on the [portfolio](https://heyeka.io/#work). Not all 
 
 ## Let's talk
 
-Got an app idea, a prototype that needs to become real, or just want to compare notes on Flutter and Laravel? Reach me on the [portfolio](https://heyeka.io), [LinkedIn](https://www.linkedin.com/in/rizky28eka/) or [email](mailto:rizkyeka.dev@gmail.com).
+Got an app idea, a prototype that needs to become real, or just want to compare notes on Flutter and Laravel? Reach me on the [portfolio](https://heyeka.io), [LinkedIn](https://www.linkedin.com/in/rizky28eka/) or [email](mailto:r28eka@gmail.com).
