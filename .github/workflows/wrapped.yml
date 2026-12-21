@@ -2,7 +2,7 @@ name: Update GitHub Wrapped
 
 on:
   schedule:
-    - cron: "0 17 * * *" # every day at 00:00 WIB
+    - cron: "7 * * * *" # every hour
   workflow_dispatch:
   push:
     branches: [main]
