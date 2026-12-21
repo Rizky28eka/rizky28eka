@@ -39,27 +39,25 @@ I build apps people actually open on their phones: the mobile app, the API behin
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[SIKAWAN](https://github.com/Rizky28eka/sikawan-face-recognition)** | Attendance with face recognition and GPS geofencing, my undergraduate thesis. Field test: 93.75% across 16 identities. [Case study →](https://heyeka.io/projects/sikawan) | Laravel · React · FastAPI · OpenCV |
-| **[Tamajiwa](https://github.com/Rizky28eka/tamajiwa-nursing-care)** | Nursing care documentation for students and lecturers. [Case study →](https://heyeka.io/projects/tamajiwa) | Flutter · Laravel |
-| **[Harmoni Sehat](https://github.com/Rizky28eka/harmoni-sehat)** | Telehealth for patients, doctors, clinics and pharmacies. [Case study →](https://heyeka.io/projects/harmoni-sehat) | Flutter · Node.js · TypeScript · MongoDB |
-| **[Everything Task](https://github.com/Rizky28eka/everything-task-app)** | Offline-first task manager. [Case study →](https://heyeka.io/projects/everything-task) | Flutter · BLoC |
-| **[Academic Supervision Instrument](https://github.com/Rizky28eka/instrument-pengajaran)** | Teacher supervision scoring with print and CSV export. [Case study →](https://heyeka.io/projects/instrumen-supervisi) | React · TypeScript · Firebase |
+| **[Fruit Market](https://github.com/Rizky28eka/fruit-market-fs)** | Full-stack fruit shop: a Flutter app for customers, admins and couriers, backed by a Node.js API with real-time order updates. | Flutter · Node.js · Express · MySQL · Socket.IO |
+| **[One Direction AI Analyst & Lyricist](https://github.com/Rizky28eka/One-Direction-AI-Analyst-Lyricist)** | Lyrics analysis (sentiment, emotion, topics, song similarity) plus an LSTM model that writes new lyrics. English and Indonesian UI. | Python · Streamlit · TensorFlow · NLTK |
+| **[AI Medical Diagnosis](https://github.com/Rizky28eka/AI-Medical-Diagnosis-App)** | Machine learning models that predict six conditions, including diabetes, heart disease and breast cancer, in one Streamlit app. | Python · scikit-learn · Streamlit |
+| **[TremorTrack](https://github.com/Rizky28eka/track-tremor)** | Predicts earthquake magnitude with a Random Forest trained on USGS data and maps ShakeMap intensity. | Python · scikit-learn · Plotly · Streamlit |
+| **[FitTrack Pro](https://github.com/Rizky28eka/fittrack-pro)** | Fitness tracker for workouts, nutrition, sleep and progress, with charts and a schedule calendar. | Flutter · Dart · fl_chart |
 
-Client and company work is on the [portfolio](https://heyeka.io/#work). Not all of its source code is public.
+More work, including private client and company projects, is on the [portfolio](https://heyeka.io/#work).
 
 <details>
 <summary><b>Where each tool is used</b></summary>
 
 | Tool | Public example |
 |---|---|
-| Flutter, Dart | [Tamajiwa](https://github.com/Rizky28eka/tamajiwa-nursing-care), [Everything Task](https://github.com/Rizky28eka/everything-task-app) |
+| Flutter, Dart | [FitTrack Pro](https://github.com/Rizky28eka/fittrack-pro), [Fruit Market](https://github.com/Rizky28eka/fruit-market-fs), [ShopEase](https://github.com/Rizky28eka/ShopEase-Modern-Ecommerce) |
 | Riverpod | [TodoList-Riverpod](https://github.com/Rizky28eka/TodoList-Riverpod) |
-| Laravel | [Tamajiwa](https://github.com/Rizky28eka/tamajiwa-nursing-care), [SIKAWAN](https://github.com/Rizky28eka/sikawan-face-recognition) |
-| Node.js, TypeScript, MongoDB, Redis, Socket.IO | [Harmoni Sehat](https://github.com/Rizky28eka/harmoni-sehat) |
-| React, Inertia, Tailwind CSS | [SIKAWAN](https://github.com/Rizky28eka/sikawan-face-recognition) |
-| PostgreSQL, Docker | [SIKAWAN](https://github.com/Rizky28eka/sikawan-face-recognition) |
-| Python, FastAPI, OpenCV, scikit-learn | [SIKAWAN AI service](https://github.com/Rizky28eka/sikawan-face-recognition/tree/HEAD/ai-service) |
-| TensorFlow | [Coursework notebook](https://github.com/Rizky28eka/Kumpulan-Tugas-Kuliah-Amikom/blob/HEAD/Deep%20Learning%20Depression%20Datasets%20%283%29.ipynb) |
+| Node.js, Express, MySQL, Socket.IO | [Fruit Market](https://github.com/Rizky28eka/fruit-market-fs) |
+| Tailwind CSS | [Portofolio_tailwind_CSS](https://github.com/Rizky28eka/Portofolio_tailwind_CSS) |
+| Python, Streamlit, scikit-learn | [TremorTrack](https://github.com/Rizky28eka/track-tremor), [AI Medical Diagnosis](https://github.com/Rizky28eka/AI-Medical-Diagnosis-App) |
+| TensorFlow, NLTK | [One Direction AI](https://github.com/Rizky28eka/One-Direction-AI-Analyst-Lyricist), [Coursework notebook](https://github.com/Rizky28eka/Kumpulan-Tugas-Kuliah-Amikom/blob/HEAD/Deep%20Learning%20Depression%20Datasets%20%283%29.ipynb) |
 
 </details>
 
