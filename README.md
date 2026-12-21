@@ -2,9 +2,11 @@
 
 # Rizky Eka Haryadi
 
-**Full-stack & mobile developer · Applied AI tinkerer**
+**Full-stack & mobile developer · Applied AI & computer vision**
 
-Bekasi, Indonesia · Informatics, Universitas AMIKOM Yogyakarta
+Flutter · Laravel · React · Node.js · Open to freelance
+
+📍 Bekasi, Indonesia · 🎓 Informatics, Universitas AMIKOM Yogyakarta
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-heyeka.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://heyeka.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rizky28eka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizky28eka/)
